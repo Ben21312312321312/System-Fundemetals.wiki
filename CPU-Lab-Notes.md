@@ -1,0 +1,1 @@
+In this lab, I used an application that simulated what the CPU would do in a real computer. The function affected during the lab includes moving data to and from memory, comparing data, counting, and other rudimentary parts. 

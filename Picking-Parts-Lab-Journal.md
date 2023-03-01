@@ -1,0 +1,1 @@
+In today's lab, we created diffrent pc build using a PC part picker. We used different computer specifications, such as games, operating systems, and raid types. I noticed during the lab that raid gets more expensive as you get, so raid 10 is the most costly to buy. It costs around 300$ per raid ten drive compared to raid 0, which usually costs about 130$.
